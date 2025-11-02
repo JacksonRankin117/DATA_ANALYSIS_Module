@@ -1,0 +1,66 @@
+RangeIndex: 134865 entries, 0 to 134864
+Data columns (total 59 columns):
+ #   Column                         Non-Null Count   Dtype  
+---  ------                         --------------   -----  
+ 0   hip                            6008 non-null    float64
+ 1   tycho2_id                      128857 non-null  object 
+ 2   solution_id                    134865 non-null  int64  
+ 3   source_id                      134865 non-null  int64  
+ 4   random_index                   134865 non-null  int64  
+ 5   ref_epoch                      134865 non-null  float64
+ 6   ra                             134865 non-null  float64
+ 7   ra_error                       134865 non-null  float64
+ 8   dec                            134865 non-null  float64
+ 9   dec_error                      134865 non-null  float64
+ 10  parallax                       134865 non-null  float64
+ 11  parallax_error                 134865 non-null  float64
+ 12  pmra                           134865 non-null  float64
+ 13  pmra_error                     134865 non-null  float64
+ 14  pmdec                          134865 non-null  float64
+ 15  pmdec_error                    134865 non-null  float64
+ 16  ra_dec_corr                    134865 non-null  float64
+ 17  ra_parallax_corr               134865 non-null  float64
+ 18  ra_pmra_corr                   134865 non-null  float64
+ 19  ra_pmdec_corr                  134865 non-null  float64
+ 20  dec_parallax_corr              134865 non-null  float64
+ 21  dec_pmra_corr                  134865 non-null  float64
+ 22  dec_pmdec_corr                 134865 non-null  float64
+ 23  parallax_pmra_corr             134865 non-null  float64
+ 24  parallax_pmdec_corr            134865 non-null  float64
+ 25  pmra_pmdec_corr                134865 non-null  float64
+ 26  astrometric_n_obs_al           134865 non-null  int64  
+ 27  astrometric_n_obs_ac           134865 non-null  int64  
+ 28  astrometric_n_good_obs_al      134865 non-null  int64  
+ 29  astrometric_n_good_obs_ac      134865 non-null  int64  
+ 30  astrometric_n_bad_obs_al       134865 non-null  int64  
+ 31  astrometric_n_bad_obs_ac       134865 non-null  int64  
+ 32  astrometric_delta_q            6008 non-null    float64
+ 33  astrometric_excess_noise       134865 non-null  float64
+ 34  astrometric_excess_noise_sig   134865 non-null  float64
+ 35  astrometric_primary_flag       134865 non-null  bool   
+ 36  astrometric_relegation_factor  134865 non-null  float64
+ 37  astrometric_weight_al          134865 non-null  float64
+ 38  astrometric_weight_ac          134770 non-null  float64
+ 39  astrometric_priors_used        134865 non-null  int64  
+ 40  matched_observations           134865 non-null  int64  
+ 41  duplicated_source              134865 non-null  bool   
+ 42  scan_direction_strength_k1     134865 non-null  float64
+ 43  scan_direction_strength_k2     134865 non-null  float64
+ 44  scan_direction_strength_k3     134865 non-null  float64
+ 45  scan_direction_strength_k4     134865 non-null  float64
+ 46  scan_direction_mean_k1         134865 non-null  float64
+ 47  scan_direction_mean_k2         134865 non-null  float64
+ 48  scan_direction_mean_k3         134865 non-null  float64
+ 49  scan_direction_mean_k4         134865 non-null  float64
+ 50  phot_g_n_obs                   134865 non-null  int64  
+ 51  phot_g_mean_flux               134865 non-null  float64
+ 52  phot_g_mean_flux_error         134865 non-null  float64
+ 53  phot_g_mean_mag                134865 non-null  float64
+ 54  phot_variable_flag             134865 non-null  object 
+ 55  l                              134865 non-null  float64
+ 56  b                              134865 non-null  float64
+ 57  ecl_lon                        134865 non-null  float64
+ 58  ecl_lat                        134865 non-null  float64
+dtypes: bool(2), float64(43), int64(12), object(2)
+memory usage: 58.9+ MB
+None
